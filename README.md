@@ -69,8 +69,12 @@ The game stores player statistics in `scores.json`.
 ---
 
 ## 📁 Project Structure
-achivements.py
-gui.py
-main.py
-score_manager.py
-scores.json
+Hangman-Game/
+│
+├── gui.py              # Main GUI game (Tkinter interface + game logic)
+├── main.py             # Entry point to start the game (optional launcher)
+├── score_manager.py    # Handles saving and loading player scores (JSON)
+├── achievements.py     # Achievement system (milestones like 5 wins, 10 wins, etc.)
+├── scores.json         # Stores player statistics permanently
+├── README.md           # Project documentation
+![Hangman Game Screenshot](hangman_game.png)
